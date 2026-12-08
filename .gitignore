@@ -1,0 +1,11 @@
+# Private: never commit
+credentials.json
+state.json
+state.json.*
+*.lock
+
+# Environments / caches
+venv/
+.venv/
+__pycache__/
+*.pyc
